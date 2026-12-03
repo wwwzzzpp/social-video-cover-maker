@@ -1,0 +1,13 @@
+# 排除个人原视频与生成的封面输出目录，避免误传大文件或隐私素材到公开仓库
+*.mp4
+*.mov
+*.mkv
+*.avi
+*_封面输出/
+
+# Python / macOS 临时文件
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
